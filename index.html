@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YK Kim, PhD | UX Researcher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #18191c; --muted: #5a5c62; --line: #e4e1da; --bg: #f8f7f4; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Inter", system-ui, sans-serif; }
+
+  /* Top banner: name far left, menu on the right */
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(248,247,244,.92); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; padding: 0 40px; }
+  .brand { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.02em; text-decoration: none; color: var(--ink); white-space: nowrap; }
+  nav { display: flex; align-items: center; gap: 28px; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--muted); white-space: nowrap; transition: color .15s; }
+  nav a:hover, nav a:focus-visible { color: var(--ink); }
+  nav a.ext::after { content: " \2197"; font-size: 12px; }
+  nav a.box { border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; background: #fff; color: var(--ink); }
+  nav a.box:hover { border-color: var(--ink); }
+
+  /* Empty sections so the menu links have somewhere to go (content comes later) */
+  main section { min-height: 70vh; }
+
+  @media (max-width: 600px) {
+    .bar { padding: 0 16px; height: 56px; }
+    .brand { font-size: 18px; }
+    nav { gap: 14px; }
+    nav a { font-size: 13.5px; }
+    nav a.box { padding: 4px 8px; }
+  }
+  @media (max-width: 480px) {
+    .bar { gap: 14px; }
+    .brand { font-size: 17px; }
+    nav { gap: 12px; }
+    nav a { font-size: 13px; }
+    nav a.ext::after { content: ""; }
+  }
+</style>
+</head>
+<body id="top">
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="#top">YK Kim</a>
+    <nav aria-label="Main">
+      <a href="#intro">Intro</a>
+      <a href="#work">Selected Work</a>
+      <a class="ext" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="box ext" href="https://www.linkedin.com/in/yk-kim-phd-31714140" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="intro"></section>
+  <section id="work"></section>
+</main>
+
+</body>
+</html>
