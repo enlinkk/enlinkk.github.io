@@ -108,3 +108,4 @@ footer.site { border-top: 1px solid var(--line); padding: 28px 0 40px; font-size
   nav a.ext::after { content: ""; }
 }
 div.card:hover { border-color: var(--line); transform: none; }
+.light { font-weight: 400; }
