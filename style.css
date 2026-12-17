@@ -178,4 +178,10 @@ main.cs + footer.site .wrap { max-width: 1200px; }
 .qc.hot { background: #fbeea0; }
 .qc b { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 17px; }
 .qc small { color: var(--muted); font-size: 13px; }
-div.card:hover { border-color: var(--line); transform: none; }
+.acc-body .flowcards .strand h5 { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 16px; margin: 0 0 6px; line-height: 1.25; }
+.acc-body .flowcards .strand p b { color: var(--ink); font-weight: 500; }
+.decide { display: grid; gap: 8px; margin: 16px 0; }
+.decide .d { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 14px 16px; border-radius: 8px; font-size: 15px; }
+.decide .d b { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; }
+.decide .go { background: #e3efe9; } .decide .mid { background: #fbf3c8; } .decide .stop { background: #f6dfdb; }
+@media (max-width: 900px) { .decide .d { grid-template-columns: 1fr; gap: 4px; } }
