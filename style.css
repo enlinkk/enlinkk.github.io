@@ -164,4 +164,18 @@ main.cs + footer.site .wrap { max-width: 1200px; }
 .cs-meta dt { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); padding-top: 3px; }
 .cs-meta dd { margin: 0; font-size: 16px; }
 .cs-meta + .cs-result { margin-top: 0; }
+.acc-body h4.sub { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 17px; margin: 24px 0 8px; }
+.acc-body .strand .stp { margin-bottom: 6px; }
+.formula { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 17px; background: #eef4f1; border-left: 3px solid var(--accent); padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 12px 0 16px; }
+.quad-wrap { display: grid; grid-template-columns: 26px 1fr; grid-template-rows: 1fr auto; gap: 6px; margin: 16px 0; }
+.qy, .qx { font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); display: flex; justify-content: space-between; }
+.qy { writing-mode: vertical-rl; transform: rotate(180deg); }
+.qx { grid-column: 2; }
+.qy span, .qx span { color: var(--accent); }
+.q2 { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; min-height: 220px; }
+.qc { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 12px; }
+.qc:nth-child(2n) { border-right: 0; } .qc:nth-child(n+3) { border-bottom: 0; }
+.qc.hot { background: #fbeea0; }
+.qc b { font-family: "Space Grotesk", system-ui, sans-serif; font-size: 17px; }
+.qc small { color: var(--muted); font-size: 13px; }
 div.card:hover { border-color: var(--line); transform: none; }
